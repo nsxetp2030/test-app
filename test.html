@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>お絵かき</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app">
+    <header class="toolbar">
+      <h1 class="title">お絵かき</h1>
+
+      <div class="tools">
+        <label class="tool" title="色">
+          <span class="tool-label">色</span>
+          <input type="color" id="color" value="#222222">
+        </label>
+
+        <label class="tool" title="太さ">
+          <span class="tool-label">太さ</span>
+          <input type="range" id="size" min="1" max="40" value="4">
+          <span id="sizeValue" class="size-value">4</span>
+        </label>
+
+        <button type="button" id="pen" class="btn active" aria-pressed="true">ペン</button>
+        <button type="button" id="eraser" class="btn" aria-pressed="false">消しゴム</button>
+        <button type="button" id="undo" class="btn">戻す</button>
+        <button type="button" id="clear" class="btn btn-danger">クリア</button>
+      </div>
+    </header>
+
+    <main class="canvas-wrap">
+      <canvas id="canvas"></canvas>
+    </main>
+
+    <p class="hint">マウスまたは指で描いてください</p>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>

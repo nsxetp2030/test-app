@@ -1,0 +1,167 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  min-height: 100vh;
+  font-family: "Segoe UI", "Hiragino Sans", "Yu Gothic UI", sans-serif;
+  background: linear-gradient(145deg, #e8f0fe 0%, #f5e6ff 50%, #fff5e6 100%);
+  color: #1a1a2e;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1rem;
+}
+
+.app {
+  width: min(900px, 100%);
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.toolbar {
+  background: #fff;
+  border-radius: 16px;
+  padding: 1rem 1.25rem;
+  box-shadow: 0 4px 24px rgba(0, 0, 0, 0.08);
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 1rem 1.5rem;
+}
+
+.title {
+  font-size: 1.35rem;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  white-space: nowrap;
+}
+
+.tools {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.75rem 1rem;
+  flex: 1;
+}
+
+.tool {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 0.875rem;
+}
+
+.tool-label {
+  color: #555;
+  white-space: nowrap;
+}
+
+#color {
+  width: 2.5rem;
+  height: 2.5rem;
+  border: 2px solid #e0e0e0;
+  border-radius: 8px;
+  padding: 2px;
+  cursor: pointer;
+  background: none;
+}
+
+#color::-webkit-color-swatch-wrapper {
+  padding: 0;
+}
+
+#color::-webkit-color-swatch {
+  border: none;
+  border-radius: 4px;
+}
+
+#size {
+  width: 100px;
+  accent-color: #5b6ee8;
+}
+
+.size-value {
+  min-width: 1.5rem;
+  font-variant-numeric: tabular-nums;
+  font-weight: 600;
+  color: #5b6ee8;
+}
+
+.btn {
+  padding: 0.5rem 1rem;
+  border: 2px solid #e0e0e0;
+  border-radius: 10px;
+  background: #fafafa;
+  font-size: 0.875rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.15s, border-color 0.15s, transform 0.1s;
+  white-space: nowrap;
+}
+
+.btn:hover {
+  background: #f0f0f0;
+  border-color: #ccc;
+}
+
+.btn:active {
+  transform: scale(0.97);
+}
+
+.btn.active {
+  background: #5b6ee8;
+  border-color: #5b6ee8;
+  color: #fff;
+}
+
+.btn-danger {
+  border-color: #ffc9c9;
+  color: #c92a2a;
+  background: #fff5f5;
+}
+
+.btn-danger:hover {
+  background: #ffe3e3;
+  border-color: #ffa8a8;
+}
+
+.canvas-wrap {
+  background: #fff;
+  border-radius: 16px;
+  padding: 0.5rem;
+  box-shadow: 0 4px 24px rgba(0, 0, 0, 0.08);
+  touch-action: none;
+}
+
+#canvas {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 12px;
+  cursor: crosshair;
+  background: #fff;
+  border: 1px solid #eee;
+}
+
+.hint {
+  text-align: center;
+  font-size: 0.8rem;
+  color: #888;
+}
+
+@media (max-width: 520px) {
+  .toolbar {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .tools {
+    justify-content: center;
+  }
+}
